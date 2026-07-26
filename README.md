@@ -103,24 +103,4 @@ Features:
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=username-yuvrajgade14630&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=username-yuvrajgade14630&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=username-yuvrajgade14630&theme=tokyonight)
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-<a href="https://github.com/username-yuvrajgade14630">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
 ⭐ *Thanks for visiting my profile! Feel free to explore my repositories and follow my journey.*
