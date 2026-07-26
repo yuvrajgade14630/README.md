@@ -27,8 +27,6 @@ Computer Science Engineering Student | Full Stack Developer | AI Enthusiast
 
 ### Frameworks & Libraries
 - Flask
-- Node.js
-- Express.js
 
 ### Database
 - MySQL
